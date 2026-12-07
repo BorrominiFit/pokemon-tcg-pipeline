@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T17:36:16.550438Z",
-  "iso_week": "2026-W49",
+  "generated_at": "2026-12-07T17:43:17.331937Z",
+  "iso_week": "2026-W50",
   "summary": {
     "preorder_count": 0,
     "accumulate_count": 0,
@@ -148,8 +148,8 @@
     }
   ],
   "run_metadata": {
-    "generated_at": "2026-11-30T17:36:16.550438Z",
-    "iso_week": "2026-W49",
+    "generated_at": "2026-12-07T17:43:17.331937Z",
+    "iso_week": "2026-W50",
     "n_raw_signals": 1,
     "n_products": 4,
     "dry_run": false
